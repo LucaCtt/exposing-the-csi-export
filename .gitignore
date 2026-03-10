@@ -11,4 +11,5 @@ wheels/
 
 # Dataset and output
 out/
+out.zip
 dataset
